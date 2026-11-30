@@ -19,7 +19,7 @@ build:
     <div class="stat-label">口頭発表</div>
   </div>
   <div class="stat-item">
-    <div class="stat-number">10</div>
+    <div class="stat-number">11</div>
     <div class="stat-label">招待講演</div>
   </div>
 </div>
@@ -117,6 +117,11 @@ build:
 </article>
 </section>
 <section class="home-pubs-panel panel-talks">
+<article class="home-pubs-card">
+<p class="home-pubs-meta">2026 / 招待講演</p>
+<h3>深層学習を用いたかたちの定量化に向けて</h3>
+<p class="home-pubs-venue">進化可能性変動史オンラインセミナー (2026年11月30日)</p>
+</article>
 <article class="home-pubs-card">
 <p class="home-pubs-meta">2026 / 招待講演</p>
 <h3>生き物のかたちの違いを測るAI</h3>

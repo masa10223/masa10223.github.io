@@ -50,6 +50,7 @@ My research aims to treat life phenomena as a hierarchical system of morphology,
 - **Tsutsumi** et al. Decoding Anadara shell morphology with deep learning. bioRxiv (2026)
 
 ## Invited Talks
+- 2026/11/30 — Towards quantification of form using deep learning. Online Seminar on Evolutionary Potential and Fluctuation History
 - 2026/07/30 — AI for measuring morphological differences among living organisms. FY2026 University of Tsukuba Open Lecture
 - 2026/07/27 — Towards quantification of form using information science. Workshop on Quantification of Form 2026
 - 2026/07/15 — Development of methods for quantifying biological morphology with an information-science approach. Japan Society for Cell Biology

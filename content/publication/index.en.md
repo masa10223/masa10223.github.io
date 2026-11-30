@@ -64,6 +64,9 @@ layout: "single"
 <div class="talk-list">
 
 **2026**
+- Towards quantification of form using deep learning  
+  *Masato Tsutsumi*  
+  *Online Seminar on Evolutionary Potential and Fluctuation History* (November 30, 2026) Invited
 - AI for measuring morphological differences among living organisms  
   *Masato Tsutsumi*  
   *FY2026 University of Tsukuba Open Lecture: Frontiers of Interdisciplinary Life Science Research 2026* (July 30, 2026) Invited
@@ -157,6 +160,11 @@ layout: "single"
 ## 📝 Other Achievements
 
 <div class="misc-list">
+
+**2026**
+- Extracting essential features from biological data using AI: a high-precision analysis platform for biological morphology and gene-expression data  
+  *BioJapan / Regenerative Medicine JAPAN / healthTECH JAPAN 2026* (October 7–9, 2026)  
+  [researchmap](https://researchmap.jp/masato_tsutsumi?lang=en)
 
 **Reviews & Commentary**
 - Characterization of biological morphology by using machine learning  
