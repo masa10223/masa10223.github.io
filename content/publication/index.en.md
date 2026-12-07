@@ -64,6 +64,9 @@ layout: "single"
 <div class="talk-list">
 
 **2026**
+- Development of a deep-learning tracking model for Drosophila larval behavior, and career choices so far  
+  *Masato Tsutsumi*  
+  *Mechano-Bio Discussion Meeting 2026 Career Seminar* (December 7, 2026) Invited
 - Towards quantification of form using deep learning  
   *Masato Tsutsumi*  
   *Online Seminar on Evolutionary Potential and Fluctuation History* (November 30, 2026) Invited

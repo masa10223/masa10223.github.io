@@ -19,7 +19,7 @@ build:
     <div class="stat-label">Presentations</div>
   </div>
   <div class="stat-item">
-    <div class="stat-number">11</div>
+    <div class="stat-number">12</div>
     <div class="stat-label">Invited Talks</div>
   </div>
 </div>
@@ -123,6 +123,11 @@ build:
 </article>
 </section>
 <section class="home-pubs-panel panel-talks">
+<article class="home-pubs-card">
+<p class="home-pubs-meta">2026 / Invited Talk</p>
+<h3>Development of a deep-learning tracking model for Drosophila larval behavior, and career choices so far</h3>
+<p class="home-pubs-venue">Mechano-Bio Discussion Meeting 2026 Career Seminar (December 7, 2026)</p>
+</article>
 <article class="home-pubs-card">
 <p class="home-pubs-meta">2026 / Invited Talk</p>
 <h3>Towards quantification of form using deep learning</h3>
