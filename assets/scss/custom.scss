@@ -1979,6 +1979,21 @@ section#publications.home-section {
   color: #93c5fd;
 }
 
+.pub-page-badge {
+  display: inline-block;
+  margin-left: 0.45rem;
+  padding: 0.12rem 0.45rem;
+  border-radius: 6px;
+  border: 1px solid rgba(125, 211, 252, 0.55);
+  background: rgba(14, 116, 144, 0.28);
+  color: #e0f2fe;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  vertical-align: middle;
+}
+
 .pub-page-card-body {
   font-size: 0.95rem;
   line-height: 1.64;

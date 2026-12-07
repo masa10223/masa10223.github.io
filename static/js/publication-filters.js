@@ -22,6 +22,7 @@
         },
         results: "件",
         noResults: "条件に一致する業績はありません。",
+        invitedBadge: "招待あり",
       }
     : {
         search: "Search",
@@ -40,6 +41,7 @@
         },
         results: "results",
         noResults: "No publications found with current filters.",
+        invitedBadge: "Invited",
       };
 
   const sections = [
@@ -73,12 +75,21 @@
 
         const inlineYear = rawText.match(/(19|20)\d{2}/);
         const year = currentYear || (inlineYear ? Number(inlineYear[0]) : 0);
+        const invitedMarked = /招待有り|招待あり|\bInvited\b/i.test(rawText);
+        const isInvited = section.id === "talks" || invitedMarked;
+        const cleanedHtml = li.innerHTML
+          .replace(/\s*(招待有り|招待あり|\bInvited\b)\s*$/i, "")
+          .trim();
+        const searchText = `${rawText} ${isInvited ? `${i18n.invitedBadge} invited 招待あり 招待有り` : ""}`
+          .toLowerCase()
+          .trim();
         items.push({
           type: section.id,
           typeLabel: section.label,
           year,
-          text: rawText.toLowerCase(),
-          html: li.innerHTML,
+          invited: isInvited,
+          text: searchText,
+          html: cleanedHtml || li.innerHTML,
         });
       }
     }
@@ -176,7 +187,9 @@
       .map(
         (item) => `
       <article class="pub-page-card">
-        <p class="pub-page-card-meta">${item.year > 0 ? item.year : "-"} / ${item.typeLabel}</p>
+        <p class="pub-page-card-meta">${item.year > 0 ? item.year : "-"} / ${item.typeLabel}${
+          item.invited ? ` <span class="pub-page-badge">${i18n.invitedBadge}</span>` : ""
+        }</p>
         <div class="pub-page-card-body">${item.html}</div>
       </article>
     `
